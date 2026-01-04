@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- this is head section -->
+    <meta charset="UTF-8">
+    <!-- this is meta charset -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My Travel Blog</title>
+</head>
+<body>
+    <h1><em>My Travel Blog</em></h1>
+    <h2><b>Digonto Roy Topu</b></h2>
+    <span> <strong>What i bought</strong></span>
+     <div>
+        <p>I went to Cox’s Bazar maybe 2 years ago.we have enjoyed lots of fun.that was my first traveling in Cox’s Bazar. There was lots of beautiful scenery.such as swimming pool,fountain, etc. After enjoying then i went to Cox’s sea beach.first i went to sea pearl water park.really it was blooming for me.</p>
+        <p id="more" style="display: none;">
+            Travelling offers invaluable experiences, broadening horizons by immersing us in new cultures, foods, and perspectives, breaking daily routines for mental rejuvenation, and fostering personal growth through hands-on learning beyond textbooks. From ancient ruins to bustling markets, each journey teaches adaptability, communication, and a deeper appreciation for global diversity, transforming us into more informed and empathetic global citizens, making it more than just a hobby but a vital life education. </p>
+        <button onclick="showmore()" id="readBtn" style="background-color:lightgreen;color:black;">Read More</button>
+    </div>
+    <h3>Things I Bought</h3>
+    <ol>
+        <li>Local snacks and sweets</li>
+        <li>Handmade cake</li>
+        <li>Traditional clothes</li>
+        <li>Some book items</li>
+        <li>Had cap</li>
+        <li>Some dried fish</li>
+    </ol>
+    <span><strong>My Favourite Food</strong></span>
+<ul>
+    <li>Sea food</li>
+    <li>Octopus</li>
+    <li>Fish BBQ</li>
+    <li>Bhetki Paturi</li>
+    <li>Alongside staples like Kalijira rice</li>
+    <li>Coconut water</li>
+</ul>
+ <div><img src="images/bhorta.jpg" alt ="Bhorta" width="500" height="200">
+    <img src="images/cajun seafood.jpg" alt="Cajun Seafood" width="500" height="200">
+    <img src="images/crab.jpg" alt="Crab" width="500" height="200">
+    <img src="images/fish.jpg" alt="delicious Fish" width="500" height="200">
+    </div>
+<br>
+<br>
+<a href="https://www.youtube.com/watch?v=YwEKIl3qQzA&list=RDYwEKIl3qQzA&start_radio=1" target="_blank">
+    Listen to my Favourite Travel Song
+    
+    
+    
+</a>
+
+    <script>
+        function showmore() {
+            var moreText = document.getElementById("more");
+            if (moreText.style.display === "none") {
+                moreText.style.display = "inline";
+            } else {
+                moreText.style.display = "none";
+            }
+        }
+    </script>
+
+     
+</body>
+</html>
